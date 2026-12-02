@@ -7,7 +7,6 @@
     "ai data centers are moving into skyscrapers built for offices": 1796103497756,
     "ai data centers leave households paying billions in grid costs": 1794604829887,
     "ai data centers rising costs fuel us political backlash": 1794166026390,
-    "ai investors are racing to get insurance on the biggest market bet in history world news": 1793561227945,
     "ai is becoming a disaster for the climate": 1795381097320,
     "ais nogood very bad election": 1793913888777,
     "alberta sets limits on where ai data centres can be built amid backlash": 1795041083976,
@@ -33,6 +32,7 @@
     "dublin weighs data center ban new zoning regulations": 1794955771050,
     "ecl csc1 35mw ai data center fully leased as demand for inferencescale colocation outpaces gridconnected development in northern california": 1793739064848,
     "edgecore digital infrastructure completes 521 million assetbacked financing for silicon valley data center": 1793913888777,
+    "equinix expands bloom fuel cells across data centers": 1796216435183,
     "exclusive trumps interior secretary expected to attend presidio board meeting in sf": 1794433750828,
     "feds warsh to take stock of ai revolution as us public grows wary": 1794604829887,
     "from odisha to silicon valley santosh sahu contests for mayor in californias milpitas": 1793660570165,
@@ -41,6 +41,8 @@
     "highrise data centers san joss 180 park plan": 1796103497756,
     "how the fate of a michigan data center hinges on anthropics mega ipo": 1793739064848,
     "in the shadow of a refinery antidata center organizing in contra costa leans on legacy of environmental justice": 1795989932506,
+    "inside the silicon valley data center hiding in plain sight": 1796216435183,
+    "ip infusion ocnos 71 extends evpn services from data center to wan and brings lossless congestion control to 800g ai fabrics": 1796216435183,
     "is it time for a new pa government agency to oversee data centers": 1795989932506,
     "just tear san francisco centre down already so something new and better can rise": 1795989932506,
     "kalshi traders say state data center moratoriums are more likely than not": 1795649486710,
@@ -56,7 +58,6 @@
     "nasa eyes data center lease at ames research center": 1795294244991,
     "nasa eyes moffett field as site for massive data center": 1795212690528,
     "nasa eyes moffett field in mountain view for massive data center": 1795564119208,
-    "neoclouds these firms youve never heard of are feeding fears the ai bubble could burst": 1793561227945,
     "nuvacore lands 200 million to build ai data center cpus": 1796103497756,
     "nvidia orders data center clients to reduce china exposure ft": 1793739064848,
     "nvidia orders data centers to reduce china exposure": 1793739064848,
@@ -127,10 +128,11 @@
     "voters reject data centers in 41 ballot measures as silicon valleys political bet sours": 1793826709319,
     "what is the world that we want to live in ai data centers and the language of silicon valley": 1794079128295,
     "when a data center comes to town": 1795989932506,
+    "when the grid becomes optional ecls yuval bachar on the next phase of ai infrastructure": 1796216435183,
     "who is alice huang the alleged chinese spy at the center of the nvidia scandal": 1794433750828,
     "will democrats really crush data centers": 1794166026390,
     "will the new congress stand up to big tech": 1794433750828,
     "would you hate data centers less if they were called ai compute campuses": 1793739064848
   },
-  "updated_ms": 1796103497756
+  "updated_ms": 1796216435183
 }
