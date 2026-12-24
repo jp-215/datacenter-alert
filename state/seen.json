@@ -1,7 +1,6 @@
 {
   "seen": {
     "10 states with data centers on the ballot all voted to ban them": 1797226251282,
-    "1000 acres along missouri river up for sale as hazelwood weighs data center ban": 1795485893359,
     "2026 was the year more people stood up to big tech and pushed back against ai proliferation": 1797622589789,
     "350mw data center campus proposed in new south wales australia": 1795649486710,
     "5 things to know about nvidias relationship with santa clara": 1796423064856,
@@ -30,7 +29,6 @@
     "court ruling gives gilroy homeless residents reprieve for now": 1797460372281,
     "data center proposal in san joses alviso district": 1797706964161,
     "data centers are ok here if": 1796103497756,
-    "data centers face new roadblock in san mateo county": 1795485893359,
     "dozens of people call for tighter restrictions on data centers in san jose": 1796595492408,
     "dublin city council approves 45day data center moratorium": 1796317649694,
     "early spacex investor says elon musk is right to bet on orbital data centers theres no nimbyism in space": 1796778804701,
@@ -57,12 +55,14 @@
     "just tear san francisco centre down already so something new and better can rise": 1795989932506,
     "kalshi traders say state data center moratoriums are more likely than not": 1795649486710,
     "ky economic incentive board gives 1 billion sales tax break to carroll county data center": 1797060749836,
+    "lam research buys big san jose office buildings in economic boost": 1798144254921,
     "land power water and debt": 1796508825527,
+    "landmark dividend pays 669m for nvidialeased san jose property": 1798144254921,
     "liccardos bipartisan data center bill headed to trump for signature": 1796317649694,
+    "loudoun data center pause puts 28 projects in limbo": 1798144254921,
     "madrone raises 500k from nvidia y combinator for datacenter cooling": 1795564119208,
     "marvell continues streak as fittest firm winner in silicon valley turkey trot": 1796103497756,
     "menlo equities unloads nvidialeased data center in san jose for 67m": 1798057796855,
-    "nasa considers leasing land for data centers in mountain view": 1795485893359,
     "nasa eyes moffett field in mountain view for massive data center": 1795564119208,
     "nashvillans demand more safeguards from data centers as the citys moratorium expires": 1796508825527,
     "new data centers to resume construction in san jose others face tougher review": 1797060749836,
@@ -87,10 +87,7 @@
     "pittsburgs data center plan faces growing opposition and unanswered questions": 1797405560528,
     "polk county data center plans": 1796702967482,
     "potential nasa data center in mountain view raises concerns ma chronicle": 1796778804701,
-    "power hungry one bay area citys fight against the ai data center boom": 1795485893359,
     "san francisco blocks new data centers until next fall": 1795564119208,
-    "san francisco economy rides ai boom": 1795485893359,
-    "san franciscos ai boom meets a market selloff as crash worries grow": 1795485893359,
     "san jos data center standards and federal community empowerment act": 1797460372281,
     "san jos welcomes data centers with new standards": 1797060749836,
     "san jose becomes first bay area city to adopt sweeping data center rules": 1796880951303,
@@ -113,6 +110,7 @@
     "sk hynix reportedly builds a 15 mw ai test lab in san jose": 1798057796855,
     "sk hynix reportedly preparing demonstration ai data center in san jose": 1797972256007,
     "sk hynix to build 495 million ai validation center in san jose moving to lock in custom memory": 1798057796855,
+    "sk hynix to build ai chip testing center in silicon valley": 1798144254921,
     "solano co supervisors block data center proposals for countys open space": 1797405560528,
     "south african govt floats converting old power stations into data centers": 1795736309285,
     "south bay residents call for moratorium on data center expansions": 1796595492408,
@@ -130,5 +128,5 @@
     "when a data center comes to town": 1795989932506,
     "when the grid becomes optional ecls yuval bachar on the next phase of ai infrastructure": 1796216435183
   },
-  "updated_ms": 1798057796855
+  "updated_ms": 1798144254921
 }
